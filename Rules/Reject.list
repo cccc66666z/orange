@@ -6,3 +6,4 @@ DOMAIN-SUFFIX,pdfgear.com
 DOMAIN,mlx-agent-logs-prod.s3.eu-central-1.amazonaws.com
 DOMAIN,maplocatesdksnapshot.d.meituan.net
 DOMAIN,metrics-picture.d.meituan.net
+DOMAIN-SUFFIX,app-analytics-services.com
