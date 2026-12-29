@@ -21,3 +21,15 @@ DOMAIN,hap.10010.com
 DOMAIN-WILDCARD,nis*.10010.com
 DOMAIN,ye.dun.163yun.com
 DOMAIN,onepass.geetest.com
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN,log.mmstat.com
+DOMAIN,wgo.mmstat.com
+DOMAIN,adash.m.taobao.com
+DOMAIN,adashx.m.taobao.com
+DOMAIN,h-adashx.ut.taobao.com
+DOMAIN,fp-it.fengkongcloud.com
+DOMAIN,api-fp-retry-bj.fengkongcloud.com
+DOMAIN-SUFFIX,fraudmetrix.cn
+DOMAIN,constid.dingxiang-inc.com
