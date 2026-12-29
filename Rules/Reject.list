@@ -7,3 +7,17 @@ DOMAIN,mlx-agent-logs-prod.s3.eu-central-1.amazonaws.com
 DOMAIN,maplocatesdksnapshot.d.meituan.net
 DOMAIN,metrics-picture.d.meituan.net
 DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,id6.me
+DOMAIN-SUFFIX,open.e.189.cn
+DOMAIN,opencloud.wostore.cn
+DOMAIN,auth.wosms.cn
+DOMAIN,hs.wosms.cn
+DOMAIN,id.mail.wo.cn
+DOMAIN,mdn.open.wo.cn
+DOMAIN,hmrz.wo.cn
+DOMAIN,enrichgw.10010.com
+DOMAIN,hap.10010.com
+DOMAIN-WILDCARD,nis*.10010.com
+DOMAIN,ye.dun.163yun.com
+DOMAIN,onepass.geetest.com
