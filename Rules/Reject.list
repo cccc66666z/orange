@@ -4,3 +4,5 @@ DOMAIN-SUFFIX,mon11-misc-lq.fqnovel.com
 DOMAIN-SUFFIX,frontier100-toutiao-lf.fqnovel.com
 DOMAIN-SUFFIX,pdfgear.com
 DOMAIN,mlx-agent-logs-prod.s3.eu-central-1.amazonaws.com
+DOMAIN,maplocatesdksnapshot.d.meituan.net
+DOMAIN,metrics-picture.d.meituan.net
